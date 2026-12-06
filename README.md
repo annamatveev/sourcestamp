@@ -7,7 +7,8 @@ pop-up Form Blocks and needs no backend.
 
 **This is commercial software by AB Studio, not open source.** The code is
 hosted here so it can be served from a CDN. Using it on a site requires a
-licence (see [LICENSE](LICENSE)). Purchase link and setup guide: coming soon.
+licence (see [LICENSE](LICENSE)). Buy a licence, which includes the setup
+guide: **[gumroad.com/l/alfmho](https://gumroad.com/l/alfmho)**
 
 Support and licensing questions: **contact@abstudio.io**
 
