@@ -1,5 +1,6 @@
 /*!
- * SourceStamp for Squarespace v1.0.0
+ * SourceStamp for Squarespace v1.1.0
+ * (c) 2026 AB Studio
  * Adds where each visitor came from (ad, campaign, referring site, landing
  * page) to native Squarespace form submissions through Hidden fields.
  * Licence: see LICENSE. One copy per licensed site.
@@ -30,7 +31,7 @@
 
   if (window.SourceStamp && window.SourceStamp.version) return; // loaded twice
 
-  var VERSION = '1.0.0';
+  var VERSION = '1.1.0';
   var MAX = 100;                       // Squarespace's Hidden field limit
   var STORAGE_KEY = 'sourcestamp_v1';
   var DEBUG_KEY = 'sourcestamp_debug';
@@ -59,6 +60,8 @@
 
   // Hidden field (SQF_ + label in capitals, spaces as underscores) -> value.
   // Labels: "Source" -> SQF_SOURCE, "Latest Source" -> SQF_LATEST_SOURCE.
+  // Fields already labelled "utm_source" (or "UTM Source") -> SQF_UTM_SOURCE
+  // get the same values as Source and so on, so existing forms work unchanged.
   var FIELDS = {
     SQF_SOURCE: ['first', 'source'],
     SQF_MEDIUM: ['first', 'medium'],
@@ -78,7 +81,12 @@
     SQF_LATEST_TERM: ['last', 'term'],
     SQF_LATEST_CONTENT: ['last', 'content'],
     SQF_LATEST_LANDING: ['last', 'landing'],
-    SQF_LATEST_REFERRER: ['last', 'referrer']
+    SQF_LATEST_REFERRER: ['last', 'referrer'],
+    SQF_UTM_SOURCE: ['first', 'source'],
+    SQF_UTM_MEDIUM: ['first', 'medium'],
+    SQF_UTM_CAMPAIGN: ['first', 'campaign'],
+    SQF_UTM_TERM: ['first', 'term'],
+    SQF_UTM_CONTENT: ['first', 'content']
   };
 
   var IGNORE_REFERRERS = ['checkout.stripe.com', 'paypal.com', 'acuityscheduling.com'];

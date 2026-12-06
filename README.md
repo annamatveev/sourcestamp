@@ -21,8 +21,9 @@ Paste into **Settings > Developer Tools > Code Injection > Header**:
 ```
 
 Then add Hidden fields to your form with labels such as `Source`, `Medium`,
-`Campaign` and `Landing`. The setup guide lists all supported labels and
-settings.
+`Campaign` and `Landing`. Fields already labelled `utm_source`, `utm_medium`,
+`utm_campaign`, `utm_term` or `utm_content` work too. The setup guide lists
+all supported labels and settings.
 
 `@1` always serves the latest 1.x version, so fixes arrive automatically. To
 pin an exact version instead, use e.g. `@1.0.0`; you can then also add a
@@ -30,4 +31,6 @@ Subresource Integrity hash.
 
 ## Versions
 
+- 1.1.0: also fills Hidden fields labelled utm_source, utm_medium,
+  utm_campaign, utm_term and utm_content.
 - 1.0.0: first release.
