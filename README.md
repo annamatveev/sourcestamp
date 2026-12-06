@@ -5,9 +5,11 @@ campaign, referring site and landing page to native Squarespace form
 submissions, through the form's own Hidden fields. It works with on-page and
 pop-up Form Blocks and needs no backend.
 
-**This is commercial software, not open source.** The code is hosted here so it
-can be served from a CDN. Using it on a site requires a licence (see
-[LICENSE](LICENSE)). Purchase link and setup guide: coming soon.
+**This is commercial software by AB Studio, not open source.** The code is
+hosted here so it can be served from a CDN. Using it on a site requires a
+licence (see [LICENSE](LICENSE)). Purchase link and setup guide: coming soon.
+
+Support and licensing questions: **contact@abstudio.io**
 
 ## Install (licensed users)
 
